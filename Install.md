@@ -1,8 +1,9 @@
 ### Installation: CLI
 To install the Pay. PHP SDK on the command line use the following command:
 
+> As long as this repository is not considered stable, use:
 ```bash
-# As long as this repository is not considered stable, use:
+
 composer require paynl/php-sdk:@dev
 ```
 
