@@ -1,9 +1,11 @@
-To retrieve payment information for your sales location.
+Retrieve the complete configuration of a sales location. For example all available payment methods and cores. 
 
 ```php
-use PayNL\Sdk\Model\Request\OrderCreateRequest;
+use PayNL\Sdk\Model\Request\ServiceGetConfigRequest;
 
-$request = new OrderCreateRequest();
+$config = new Config();
+$config->setUsername($_REQUEST['username'] ?? '');
+$config->setPassword($_REQUEST['password'] ?? '');
 ```
 
 <hr>
@@ -16,4 +18,4 @@ $request = new OrderCreateRequest();
 
 > Besides payment information, this function also holds information about the available cores.
 
-More information on using cores: [here](Multicore)
+More information on using cores: [here](Multicore).
