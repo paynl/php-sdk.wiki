@@ -17,3 +17,5 @@ Conditions are:
 > only the fields reference and description can be updated.  
 
 > the fields must be null, and can only be updated once.
+
+For an example, see: [here](https://github.com/paynl/php-sdk/blob/main/samples/OrderUpdate.php). 
