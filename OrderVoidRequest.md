@@ -11,4 +11,6 @@ $request = new OrderVoidRequest();
 
 #### Remarks
 
--none-
+> Cancel an order with an active reservation (status 95), voiding all payments made for that order as well.
+
+For an example, see: [here](https://github.com/paynl/php-sdk/blob/main/samples/OrderVoid.php). 
