@@ -24,7 +24,6 @@
   - [Get terminal](TerminalsGetRequest)
  
 - [Fastcheckout](Fastcheckout)
-- [Refund Status](Refundstatus)
 
 ## Exchange
 - [Exchange](Exchange)
