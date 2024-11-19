@@ -11,4 +11,6 @@ $request = new OrderDeclineRequest();
 
 #### Remarks
 
-none
+> Decline an order that is flagged for a risk check by the Verify module, refunding all payments made on this order.
+
+For an example, see: [here](https://github.com/paynl/php-sdk/blob/main/samples/OrderDecline.php). 
