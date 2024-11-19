@@ -16,7 +16,6 @@
   - [Abort order](OrderAbortRequest)
   - [Approve order](OrderApproveRequest)
   - [Decline order](OrderDeclineRequest)
-  - [Capture order](OrderCaptureRequest)
   - [Update order](OrderUpdateRequest)
   - [Refund order](TransactionRefundRequest)
   - [Refund status](TransactionStatusRequest)
