@@ -19,4 +19,4 @@ $request = new Config();
 
 More information on using cores: [here](Multicore).
 
-For an example, see: [here](https://github.com/paynl/php-sdk/blob/main/samples/ServiceGetConfig.php) 
+For an example, see: [here](https://github.com/paynl/php-sdk/blob/main/samples/ServiceGetConfig.php). 
