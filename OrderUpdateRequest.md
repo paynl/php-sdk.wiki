@@ -16,4 +16,4 @@ Conditions are:
 
 > only the fields reference and description can be updated.  
 
-> the fields must be null, and can only be update once.
+> the fields must be null, and can only be updated once.
