@@ -11,4 +11,6 @@ $request = new OrderAbortRequest();
 
 #### Remarks
 
-none
+> Abort an order, halting the regular order flow and voiding any payment attempts made to fulfill this order.
+
+For an example, see: [here](https://github.com/paynl/php-sdk/blob/main/samples/OrderAbort.php). 
