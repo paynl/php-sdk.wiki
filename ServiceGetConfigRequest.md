@@ -3,9 +3,8 @@ Retrieve the complete configuration of a sales location. For example all availab
 ```php
 use PayNL\Sdk\Model\Request\ServiceGetConfigRequest;
 
-$config = new Config();
-$config->setUsername($_REQUEST['username'] ?? '');
-$config->setPassword($_REQUEST['password'] ?? '');
+$request = new Config();
+
 ```
 
 <hr>
@@ -19,3 +18,5 @@ $config->setPassword($_REQUEST['password'] ?? '');
 > Besides payment information, this function also holds information about the available cores.
 
 More information on using cores: [here](Multicore).
+
+For an example, see: [here](https://github.com/paynl/php-sdk/blob/main/samples/ServiceGetConfig.php) 
