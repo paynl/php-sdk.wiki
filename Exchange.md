@@ -7,6 +7,7 @@ The SDK includes functionality to make it very easy to setup your exchange handl
 require '../vendor/autoload.php';
 
 use PayNL\Sdk\Util\Exchange;
+use Throwable;
 
 # Instantiate exchange object
 $exchange = new Exchange();
