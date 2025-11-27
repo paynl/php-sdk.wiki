@@ -2,14 +2,14 @@ The SDK includes functionality to make it very easy to setup your exchange handl
 
 ```PHP
 <?php
- 
+
 # Include your autoload.php
-require '../vendor/autoload.php';
+require 'vendor/autoload.php';
 
+use PayNL\Sdk\Util\ExchangeResponse;
 use PayNL\Sdk\Util\Exchange;
-use Throwable;
 
-# Instantiate exchange object
+# Instantiate the exchange object using the settings from config/config.global.php
 $exchange = new Exchange();
 
 try {
@@ -18,23 +18,38 @@ try {
     $payOrder = $exchange->process();
 
     if ($payOrder->isPending()) {
-        $responseResult = yourCodeToProcessPendingOrder($payOrder->getReference());
-        $responseMessage = 'Processed pending';
+        $response = new ExchangeResponse(true, 'Ignoring pending');
+
     } elseif ($payOrder->isPaid()) {
-        $responseResult = yourCodeToProcessPaidOrder($payOrder->getReference());
-        $responseMessage = 'Processed paid. Order: ' . $payOrder->getReference();
+        $response = yourCodeToProcessPaidOrder($payOrder->getReference());
+
     } else {
-        $responseResult = true;
-        $responseMessage = 'No action defined for payment state ' . $payOrder->getStateId();
+        $response = new ExchangeResponse(true, 'No action defined for payment state ' . $payOrder->getStateId());
     }
-      
+
 } catch (Throwable $exception) {
-    $responseResult = false;
-    $responseMessage = $exception->getMessage();
+    $response = new ExchangeResponse(false, 'failed: ' . $exception->getMessage());
 }
 
-# Finally respond to Pay. by using setResponse:
-$exchange->setResponse($responseResult, $responseMessage);
+# Finally the response of your exchange handler
+$exchange->setExchangeResponse($response);
+
+
+/**
+ * @param $reference
+ * @return ExchangeResponse
+ */
+function yourCodeToProcessPaidOrder($reference): ExchangeResponse
+{
+    try {
+        // try to set your order to status paid
+        return new ExchangeResponse(true, 'successfully processed');
+
+    } catch (Throwable $exception) {
+
+        return new ExchangeResponse(false, 'could not process: ' . $exception->getMessage());
+    }
+}
 ```
 
 See also the [sample](https://github.com/paynl/SDK-PHP/blob/main/samples/Exchange.php) in the repository.
