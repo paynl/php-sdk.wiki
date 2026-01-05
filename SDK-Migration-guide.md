@@ -18,7 +18,7 @@ How to migrate refunds. [Refund migration](Migration-‐-Refund)
 
 How to retrieve transaction or order details using the new SDK. [Get transaction migration](Migration-‐-Get)
 
-How to retrieve available payment methods using the new SDK. [Payment methods migration](Migration-‐-Payment Methods)
+How to retrieve available payment methods using the new SDK. [Payment methods migration](Migration-‐-PaymentMethods)
 
 ---
 
