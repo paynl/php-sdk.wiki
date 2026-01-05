@@ -2,6 +2,7 @@
 
 - [Home](home)
 - [Installation](Install)
+- [[Migration|SDK-Migration-guide]]
 - [Configuration](Configuration)
   - [Multicore](Multicore)
 
