@@ -10,7 +10,7 @@ Each section focuses on a specific feature and is based on the official SDK samp
 
 Step-by-step migration of starting a payment. [Start payment migration](Migration-‐-Start-payment)
 
-How to migrate the exchange / webhook handling. [Exchange migration](exchange.md)
+How to migrate the exchange / webhook handling. [Exchange migration](Migration-‐-Exchange)
 
 How to migrate capturing an authorized payment. [Capture migration](capture.md)
  
