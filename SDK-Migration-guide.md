@@ -16,9 +16,9 @@ How to migrate capturing an authorized payment. [Capture migration](Migration-�
  
 How to migrate refunds. [Refund migration](Migration-‐-Refund)
 
-How to retrieve transaction or order details using the new SDK. [Get transaction migration](get.md)
+How to retrieve transaction or order details using the new SDK. [Get transaction migration](Migration-‐-Get)
 
-How to retrieve available payment methods using the new SDK. [Payment methods migration](paymentmethods.md)
+How to retrieve available payment methods using the new SDK. [Payment methods migration](Migration-‐-Payment Methods(config))
 
 ---
 
