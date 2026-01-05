@@ -12,9 +12,9 @@ Step-by-step migration of starting a payment. [Start payment migration](Migratio
 
 How to migrate the exchange / webhook handling. [Exchange migration](Migration-‐-Exchange)
 
-How to migrate capturing an authorized payment. [Capture migration](capture.md)
+How to migrate capturing an authorized payment. [Capture migration](Migration-‐-Capture)
  
-How to migrate refunds. [Refund migration](refund.md)
+How to migrate refunds. [Refund migration](Migration-‐-Refund)
 
 How to retrieve transaction or order details using the new SDK. [Get transaction migration](get.md)
 
