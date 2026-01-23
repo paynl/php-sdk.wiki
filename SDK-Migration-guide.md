@@ -1,6 +1,6 @@
 # PHP SDK Migration Guide
 
-This documentation describes how to migrate from the old [PHP-SDK](https://github.com/paynl/sdk) to this PHP-SDK.
+This documentation describes how to migrate from the old [SDK](https://github.com/paynl/sdk) to this PHP-SDK.
 
 Each section focuses on a specific feature and is based on the official SDK samples.
 
