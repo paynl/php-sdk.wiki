@@ -8,11 +8,11 @@ composer require paynl/php-sdk
 
 <hr>
 
-### Installation: Zipfile (coming)
+### Installation: Zipfile
 
 Another way to install the SDK is by using the zipfile.
 
-Download the zipfile that is included in the release itself.
+Download the zipfile that is included in the release itself (PayPHPSDKv.....zip) .
 Then unzip the contents of the file and upload it to your server.
 In your project, require the file vendor/autoload.php.
 
