@@ -4,7 +4,7 @@
 
 Install the new PHP SDK via Composer:
 
-    composer require paynl/sdk
+    composer require paynl/php-sdk
 
 This migration guide is based on the samples available in both the old and the new SDK.
 
