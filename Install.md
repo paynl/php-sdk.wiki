@@ -24,10 +24,10 @@ After installation, try a sample to see if all works well:
  cp vendor/paynl/php-sdk/samples/OrderCreateMinimal.php .
 ```
 
-Edit the file OrderCreateMinimal.php and update:   
-* the vendor path.  
-* username (AT-code).  
-* password (API token)   
+Then edit the file OrderCreateMinimal.php and update:   
+* the vendor path;
+* username (AT-code);
+* password (API token);
 * serviceId (Sales location code).  
 
 Open OrderCreateMinimal.php in your browser.
