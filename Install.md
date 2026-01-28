@@ -19,7 +19,7 @@ In your project, require the file vendor/autoload.php.
 <hr>
 
 ### After installation
-After installation try a sample to see if all works well:
+After installation, try a sample to see if all works well:
 ```bash
  cp vendor/paynl/php-sdk/samples/OrderCreateMinimal.php .
 ```
