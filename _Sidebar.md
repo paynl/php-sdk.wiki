@@ -22,6 +22,8 @@
   - [Refund status](TransactionStatusRequest)
   - [Get all terminals](TerminalsBrowseRequest)
   - [Get terminal](TerminalsGetRequest)
+  - [Get voucher info](VoucherInfoRequest)
+  - [Voucher payment](VoucherPaymentRequest)
  
 - [Fastcheckout](Fastcheckout)
 
