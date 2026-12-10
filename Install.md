@@ -1,4 +1,3 @@
-````markdown
 ## Requirements
 
 | SDK version | Minimum PHP version |
@@ -49,4 +48,3 @@ Edit your copy of `OrderCreateMinimal.php`:
 Open the sample in your local development browser. If the order is created successfully, the page displays the order ID and a payment link. Open the link to continue the test payment.
 
 Keep the edited sample local and out of version control.
-````
