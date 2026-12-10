@@ -3,7 +3,7 @@
 | SDK version | Minimum PHP version |
 | --- | --- |
 | 2.x | PHP 8.1 |
-| 3.x | PHP 8.3 |
+| 3.x | PHP 8.3 | (coming)
 
 SDK 3.0 has been tested on PHP 8.3, 8.4, 8.5, and 8.6. Enable the cURL and JSON extensions.
 
